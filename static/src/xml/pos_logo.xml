@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-extend="Chrome">
+        <t t-jquery=".pos-brand-logo" t-operation="replace">
+            <img t-att-src="widget.pos_config.custom_logo ? '/web/image/pos.config/' + widget.pos_config.id + '/custom_logo' : '/point_of_sale/static/src/img/pos_logo.png'" class="pos-brand-logo"/>
+        </t>
+    </t>
+</templates>
